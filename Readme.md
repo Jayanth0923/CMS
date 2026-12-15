@@ -1,1 +1,1 @@
-College Managment system
+# CMS
