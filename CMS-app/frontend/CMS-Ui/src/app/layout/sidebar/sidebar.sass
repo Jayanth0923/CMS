@@ -1,0 +1,223 @@
+.sidebar
+  position: fixed
+  inset: 0 auto 0 0
+  z-index: 5
+  display: flex
+  flex-direction: column
+  width: 252px
+  padding: 25px 16px 16px
+  border-right: 1px solid #e7eaee
+  background: #fff
+
+.brand
+  display: flex
+  align-items: center
+  gap: 11px
+  padding: 0 10px
+  color: #202833
+  text-decoration: none
+
+.brand-mark
+  display: grid
+  width: 31px
+  height: 31px
+  place-items: center
+  border-radius: 9px
+  color: #fff
+  background: #355c9a
+  font-size: 15px
+  font-weight: 700
+
+.brand-name
+  font-size: 16px
+  font-weight: 700
+  letter-spacing: -.35px
+
+.workspace-label
+  margin: 39px 10px 12px
+  color: #929ba6
+  font-size: 10px
+  font-weight: 700
+  letter-spacing: 1.15px
+  text-transform: uppercase
+
+.primary-nav
+  display: grid
+  gap: 4px
+
+.nav-link
+  display: flex
+  min-height: 40px
+  align-items: center
+  gap: 12px
+  padding: 0 11px
+  border-radius: 7px
+  color: #586472
+  font-size: 13px
+  font-weight: 500
+  text-decoration: none
+
+  &:hover
+    color: #202833
+    background: #f4f6f8
+
+  &.active
+    color: #294d83
+    background: #edf2fa
+    font-weight: 600
+
+svg
+  width: 17px
+  height: 17px
+  flex: 0 0 17px
+  fill: none
+  stroke: currentColor
+  stroke-width: 1.6
+  stroke-linecap: round
+  stroke-linejoin: round
+
+.sidebar-bottom
+  margin-top: auto
+
+.role-switcher
+  position: relative
+  padding-top: 13px
+  border-top: 1px solid #e7eaee
+
+.role-trigger
+  display: flex
+  width: 100%
+  align-items: center
+  gap: 10px
+  padding: 9px 8px
+  border: 0
+  border-radius: 8px
+  text-align: left
+  background: transparent
+  cursor: pointer
+
+  &:hover, &[aria-expanded='true']
+    background: #f4f6f8
+
+.avatar
+  display: grid
+  width: 34px
+  height: 34px
+  flex: 0 0 auto
+  place-items: center
+  border-radius: 50%
+  color: #355c9a
+  background: #e8eef8
+  font-size: 12px
+  font-weight: 700
+
+.role-copy
+  display: grid
+  flex: 1
+  gap: 2px
+
+.role-caption
+  color: #8b95a1
+  font-size: 10px
+
+.role-name
+  color: #202833
+  font-size: 12px
+  font-weight: 600
+
+.switch-label
+  color: #657384
+  font-size: 11px
+  font-weight: 600
+
+.role-menu
+  position: absolute
+  bottom: 62px
+  left: 0
+  width: 100%
+  padding: 7px
+  border: 1px solid #e7eaee
+  border-radius: 9px
+  background: #fff
+  box-shadow: 0 12px 30px #20283318
+
+.menu-heading
+  padding: 8px 9px 7px
+  color: #9099a4
+  font-size: 10px
+  font-weight: 700
+  letter-spacing: .8px
+  text-transform: uppercase
+
+.role-option
+  display: block
+  width: 100%
+  padding: 9px
+  border: 0
+  border-radius: 6px
+  text-align: left
+  color: #44505e
+  background: transparent
+  font-size: 12px
+  cursor: pointer
+
+  &:hover
+    color: #294d83
+    background: #edf2fa
+
+.sidebar-footnote
+  padding: 12px 8px 3px
+  color: #a1a9b2
+  font-size: 10px
+
+@media (max-width: 800px)
+  .sidebar
+    width: 215px
+
+@media (max-width: 620px)
+  .sidebar
+    position: relative
+    width: 100%
+    padding: 14px 16px 10px
+    border-right: 0
+    border-bottom: 1px solid #e7eaee
+  .brand
+    padding: 0 3px
+  .workspace-label, .sidebar-footnote
+    display: none
+  .primary-nav
+    display: flex
+    overflow-x: auto
+    gap: 3px
+    margin: 13px -4px 0
+    padding-bottom: 3px
+  .nav-link
+    min-height: 35px
+    flex: 0 0 auto
+    gap: 7px
+    padding: 0 9px
+    font-size: 11px
+  svg
+    width: 15px
+    height: 15px
+    flex-basis: 15px
+  .sidebar-bottom
+    position: absolute
+    top: 11px
+    right: 12px
+    margin: 0
+  .role-switcher
+    padding: 0
+    border: 0
+  .role-trigger
+    width: auto
+    gap: 7px
+    padding: 3px
+  .role-copy, .switch-label
+    display: none
+  .role-menu
+    top: 43px
+    right: 0
+    bottom: auto
+    left: auto
+    width: 175px

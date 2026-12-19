@@ -1,0 +1,21 @@
+*, *::before, *::after
+  box-sizing: border-box
+
+html, body
+  min-width: 320px
+  min-height: 100%
+  margin: 0
+
+body
+  color: #202833
+  background: #f7f8fa
+  font-family: 'Segoe UI', Arial, sans-serif
+  -webkit-font-smoothing: antialiased
+
+button, a
+  font: inherit
+
+@media (prefers-reduced-motion: reduce)
+  *, *::before, *::after
+    scroll-behavior: auto !important
+    transition-duration: .01ms !important

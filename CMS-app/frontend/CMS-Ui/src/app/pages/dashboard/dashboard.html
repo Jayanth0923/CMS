@@ -1,0 +1,28 @@
+<header class="page-heading">
+  <h1>{{ roles.label }} overview</h1>
+  <p>{{ roles.role() === 'student' ? 'A quick view of your academic information and college schedule.' : 'Your teaching schedule and links to assigned classes and work.' }}</p>
+</header>
+
+@if (roles.role() === 'student') {
+  <div class="overview-grid">
+    <section class="overview-item"><h2>Attendance</h2><p>Attendance summary</p><small>Current semester</small></section>
+    <section class="overview-item"><h2>Leave records</h2><p>Leave summary</p><small>Records entered by staff</small></section>
+    <section class="overview-item"><h2>Results</h2><p>Published results</p><small>Available by examination</small></section>
+    <section class="overview-item"><h2>Timetable</h2><p>Weekly schedule</p><small>Current semester</small></section>
+  </div>
+  <section class="content-section">
+    <h2>Academic information</h2>
+    <p>Your profile, attendance, leave records, results, syllabus, timetable, and academic calendar are read-only.</p>
+  </section>
+} @else {
+  <div class="overview-grid">
+    <section class="overview-item"><h2>Teaching schedule</h2><p>My timetable</p><small>Assigned periods and classes</small></section>
+    <section class="overview-item"><h2>Assigned groups</h2><p>My classes</p><small>Classes and student rosters</small></section>
+    <section class="overview-item"><h2>Attendance</h2><p>Attendance tasks</p><small>Assigned classes only</small></section>
+    <section class="overview-item"><h2>To-do</h2><p>My tasks</p><small>Teacher reminders</small></section>
+  </div>
+  <section class="content-section">
+    <h2>Teaching workspace</h2>
+    <p>Student records and attendance actions are limited to your assigned classes. This sample has no connected college data.</p>
+  </section>
+}

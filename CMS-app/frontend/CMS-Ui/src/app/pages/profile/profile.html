@@ -1,0 +1,20 @@
+<header class="page-heading">
+  <h1>My Profile</h1>
+  <p>View your {{ roles.role() === 'student' ? 'student and academic' : 'staff and department' }} details.</p>
+</header>
+
+<dl class="profile-list">
+  @if (roles.role() === 'student') {
+    <div><dt>Name</dt><dd>Student name</dd></div>
+    <div><dt>Register number</dt><dd>Student register number</dd></div>
+    <div><dt>Department</dt><dd>Department</dd></div>
+    <div><dt>Year and section</dt><dd>Current year and section</dd></div>
+    <div><dt>Academic year</dt><dd>Current academic year</dd></div>
+  } @else {
+    <div><dt>Name</dt><dd>Teacher name</dd></div>
+    <div><dt>Staff identifier</dt><dd>Staff identifier</dd></div>
+    <div><dt>Department</dt><dd>Department</dd></div>
+    <div><dt>Designation</dt><dd>Designation</dd></div>
+  }
+</dl>
+<p class="note">Sample fields only. Profile information is not connected to a database.</p>

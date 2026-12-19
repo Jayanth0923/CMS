@@ -1,0 +1,39 @@
+# Java build output
+**/target/
+**/build/
+**/.gradle/
+*.class
+
+# Angular and Node.js generated files
+**/node_modules/
+**/dist/
+**/.angular/cache/
+**/out-tsc/
+**/coverage/
+npm-debug.log*
+yarn-error.log*
+
+# Local IDE files
+**/.idea/
+**/.history/
+
+# Local environment and secret files
+**/.env
+**/.env.*
+!**/.env.example
+**/application-local.properties
+**/application-local.yml
+**/secrets/
+
+# Logs and temporary files
+*.log
+**/tmp/
+
+# Local SQL Server database files and backups
+*.mdf
+*.ldf
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db

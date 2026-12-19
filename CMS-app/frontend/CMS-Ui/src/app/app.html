@@ -1,0 +1,10 @@
+<div class="app-shell">
+  <app-sidebar />
+  <main class="main-area">
+    <header class="topbar">
+      <div class="breadcrumb">{{ roleLabel }} <span>/</span> {{ pageTitle }}</div>
+      <div class="account"><span class="account-avatar">{{ roleInitial }}</span><span>{{ roleLabel }} account</span></div>
+    </header>
+    <section class="page-content"><router-outlet /></section>
+  </main>
+</div>

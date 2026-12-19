@@ -1,0 +1,74 @@
+:host
+  display: block
+  min-height: 100vh
+
+.app-shell
+  min-height: 100vh
+
+.main-area
+  min-height: 100vh
+  margin-left: 252px
+
+.topbar
+  height: 64px
+  display: flex
+  align-items: center
+  justify-content: space-between
+  padding: 0 42px
+  border-bottom: 1px solid #e7eaee
+  background: #fff
+
+.breadcrumb
+  display: flex
+  gap: 10px
+  align-items: center
+  color: #303a46
+  font-size: 12px
+  font-weight: 600
+
+  span
+    color: #c0c6cd
+    font-weight: 400
+
+.account
+  display: flex
+  align-items: center
+  gap: 9px
+  color: #586472
+  font-size: 11px
+
+.account-avatar
+  display: grid
+  width: 30px
+  height: 30px
+  place-items: center
+  border-radius: 50%
+  color: #52616f
+  background: #edf0f3
+  font-size: 10px
+  font-weight: 700
+
+.page-content
+  width: min(100%, 1120px)
+  margin: 0 auto
+  padding: 42px 42px 64px
+
+@media (max-width: 800px)
+  .main-area
+    margin-left: 215px
+  .topbar
+    padding: 0 24px
+  .page-content
+    padding: 34px 24px 50px
+
+@media (max-width: 620px)
+  .main-area
+    margin-left: 0
+    min-height: calc(100vh - 105px)
+  .topbar
+    height: 49px
+    padding: 0 18px
+  .account > span:last-child
+    display: none
+  .page-content
+    padding: 29px 20px 42px
